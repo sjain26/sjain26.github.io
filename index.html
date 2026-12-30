@@ -273,7 +273,7 @@ svg g,svg rect,svg circle,svg path{transform-box:fill-box}
 .js-anim .job::before{transform:scale(0);transition:transform .5s var(--ease) .2s}.js-anim .job.in::before{transform:none}
 .when{font-weight:600;font-size:18px}.when .now{color:var(--signal)}
 .job h3{font-size:clamp(26px,2.8vw,38px);letter-spacing:-.035em}.org{color:var(--accent);font-weight:600;margin:6px 0 14px}
-.job li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}.job li b{color:var(--ink)}
+.job li{padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}.job li b{color:var(--ink)}.job li a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.job{grid-template-columns:1fr}}
 
 .skill{display:grid;grid-template-columns:minmax(150px,300px) 1fr;gap:4px 32px;padding:18px 0;border-top:1px solid var(--line-2);align-items:baseline}
@@ -888,6 +888,9 @@ result = <span class="c-fn">Protector</span>().<span class="c-fn">scan</span>(<s
           <h3>AI Engineer</h3>
           <div class="org">SAF3AI Inc · Indore</div>
           <ul>
+            <li>Fine-tuned <b>Gemma 4 Safety Guard</b> on 507K rows with QLoRA: 92.3 balanced score with 3.5% false alarms on unseen test sets</li>
+            <li>Trained a <b>BERT guard and prompt-injection classifier</b> that run in 34 ms combined, with F1 of 0.85 on long prompts in 15 languages</li>
+            <li>Built an <b>LLM-as-judge labelling pipeline</b> with four open-weight judges and leakage checks. <a href="#recent">See the results</a></li>
             <li>Built <b>content safety guardrails</b> covering both text and image, running inline in production</li>
             <li>Implemented LLM security testing frameworks — prompt injection, data leakage, model behavior analysis</li>
             <li>Built enterprise security compliance tooling with automated policy checks and audit trail generation</li>
